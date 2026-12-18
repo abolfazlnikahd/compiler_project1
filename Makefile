@@ -12,7 +12,10 @@ build/%.o: src/%.cpp $(wildcard src/*.hpp) | build
 build:
 	mkdir -p build
 
+test: bminor
+	./tests/run_tests.sh
+
 clean:
 	rm -rf build bminor
 
-.PHONY: clean
+.PHONY: test clean
